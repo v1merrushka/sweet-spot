@@ -1,4 +1,4 @@
-// ========== CATEGORIES ==========
+
 @use "variables" as *;
 @use "mixins" as *;
 
@@ -12,12 +12,11 @@
   display: block;
   padding: 28px 94px 19px;
   box-sizing: border-box;
-  // .cats теперь контейнер Swiper: сбрасываем его стили, чтобы вид не изменился
   position: static;
   z-index: auto;
-  overflow: visible; // иконки категорий выступают за плашку
+  overflow: visible; 
 
-  // flex-раскладка рядка перенесена сюда (внутри .swiper-wrapper)
+
   &__wrapper {
     display: flex;
     justify-content: flex-start;
@@ -28,15 +27,13 @@
     z-index: auto;
   }
 
-  // Пока все категории помещаются в плашку, ряд сдвигать не нужно: убираем transform
-  // у .swiper-wrapper, чтобы браузер не выносил его в отдельный слой (вид остаётся пиксель-в-пиксель).
-  // Класс ставит script.js по состоянию Swiper (isLocked); при необходимости прокрутки он снимается.
+  
   &--static &__wrapper {
     transform: none !important;
   }
 }
 
-// сброс transform / backface-visibility у слайдов Swiper; должен идти ДО .cat:hover
+
 .cats .cat {
   transform: none;
   -webkit-backface-visibility: visible;
@@ -44,7 +41,7 @@
 }
 
 .cat {
-  position: static; // сброс position: relative от .swiper-slide
+  position: static; 
   display: flex;
   flex-direction: column;
   align-items: center;
