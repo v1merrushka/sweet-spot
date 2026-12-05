@@ -149,8 +149,8 @@ button:hover {
   width: auto;
 }
 .header .round img.icon-bag {
-  width: 32px;
-  height: 32px;
+  width: 43px;
+  height: 43px;
   object-fit: contain;
 }
 .header__side a:not(.round) {
@@ -701,8 +701,8 @@ button:hover {
   padding: 0;
 }
 .cart__close img {
-  width: 79px;
-  height: 79px;
+  width: 63px;
+  height: 63px;
   object-fit: contain;
 }
 .cart__close:hover {
@@ -711,8 +711,7 @@ button:hover {
 .cart__item {
   display: flex;
   flex-wrap: wrap;
-  max-width: 805px;
-  gap: 40px;
+  gap: 0 99px;
   margin-top: 40px;
   align-items: flex-start;
   justify-content: flex-start;
