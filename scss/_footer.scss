@@ -1,4 +1,4 @@
-// ========== FOOTER и MOBILE MENU (на десктопе скрыто) ==========
+
 @use "variables" as *;
 @use "mixins" as *;
 
@@ -24,7 +24,7 @@
     height: auto;
   }
 
-  h4 {
+  h3 {
     font-size: 25px;
     font-weight: 700;
     line-height: 24px;
@@ -40,7 +40,7 @@
     color: $cream;
   }
 
-  h4 {
+  h3 {
     color: var(--brown);
   }
 
