@@ -1,0 +1,2 @@
+# Страница ошибки 404 (Apache). Для остальных хостингов см. README.md
+ErrorDocument 404 /404.html

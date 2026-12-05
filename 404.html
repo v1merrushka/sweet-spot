@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Sweet Spot — 404, страница не найдена</title>
+  <script>
+    /* 404 открывается по ЛЮБОМУ несуществующему адресу (например /a/b/c), поэтому пути к файлам считаем от корня сайта.
+       SITE_ROOT: '/' (свой домен, Netlify, Vercel, GitHub Pages user-сайт)
+       или '/имя-репозитория/' (GitHub Pages проекта). При открытии файла с диска (file://) ничего не меняется. */
+    (function () {
+      var SITE_ROOT = '/';
+      if (location.protocol !== 'file:') document.write('<base href="' + SITE_ROOT + '">');
+    })();
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="404.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="header__side">
+      <a class="round" href="#"><img src="images/icon-search-new.png" alt="поиск" class="icon-search"></a>
+      <a href="index.html">главная</a>
+      <a href="about.html">о нас</a>
+      <a href="#footer">контакты</a>
+    </nav>
+    <a href="index.html"><img class="header__logo" src="images/logo.png" alt="sweet spot"></a>
+    <nav class="header__side header__side--right">
+      <a class="round" href="cart.html"><img src="images/icon-bag-new.png" alt="корзина" class="icon-bag"></a>
+      <a href="#footer">доставка</a>
+      <a href="index.html#location">адреса</a>
+      <a href="index.html#desserts">десерты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="nf" data-animate="fadeIn">
+      <div class="nf__code" aria-label="ошибка 404">
+        <span>4</span>
+        <img class="nf__zero" src="images/logo.png" alt="0">
+        <span>4</span>
+      </div>
+      <h1 class="nf__title">страница не найдена</h1>
+      <p class="nf__hand hand">ой, остались одни крошки</p>
+      <p class="nf__text">возможно, ссылка устарела или адрес введён с ошибкой. вернитесь на главную: там всё самое вкусное.</p>
+      <a class="btn nf__btn" href="index.html">на главную</a>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="footer__in">
+      <img class="footer__logo" src="images/logo-new.png" alt="sweet spot">
+      <div class="footer__col">
+        <h4>для заказа:</h4>
+        <p><img src="images/icon-phone-new.png" alt="" width="22">+375 (29) 385-51-32</p>
+        <h4>следите за нами:</h4>
+        <div class="footer__socials">
+          <a href="#"><img src="images/icon-tiktok.png" alt="tiktok" width="28"></a>
+          <a href="#"><img src="images/icon-instagram.png" alt="instagram" width="28"></a>
+          <a href="#"><img src="images/icon-telegram.png" alt="telegram" width="28"></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>время работы</h4>
+        <p><img src="images/icon-clock-new.png" alt="" width="24">пн-пт: 09:00-21:00</p>
+        <p>сб: 10:00-17:00</p>
+        <p>вс: выходной</p>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="menu">
+    <a class="round" href="#"><img src="images/icon-search-new.png" alt="поиск" class="icon-search" width="30"></a>
+    <a class="round" href="#"></a>
+    <a class="round" href="cart.html"><img src="images/icon-bag-new.png" alt="корзина" class="icon-bag" width="30"></a>
+    <button class="round menu__burger" aria-label="меню">
+      <img src="images/icon-burger.png" alt="меню" width="28">
+    </button>
+    <div class="menu__list">
+      <a href="index.html">главная</a>
+      <a href="about.html">о нас</a>
+      <a href="cart.html">корзина</a>
+      <a href="#footer">контакты</a>
+    </div>
+  </nav>
+
+  <script src="script.js"></script>
+  <script>
+    /* из-за <base> ссылки «#» и «#footer» вели бы на главную; на этой странице оставляем их на месте */
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if (!a) return;
+      e.preventDefault();
+      var el = document.getElementById(a.getAttribute('href').slice(1));
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
