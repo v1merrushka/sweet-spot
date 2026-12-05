@@ -1,4 +1,4 @@
-// ========== MOBILE (макет Figma 440px, @media max-width: 767px) ==========
+
 @use "variables" as *;
 @use "mixins" as *;
 
@@ -703,7 +703,7 @@
       padding: 0;
     }
 
-    &__info h3 {
+    &__info h2 {
       font-size: 35px;
       line-height: 34px;
       margin-bottom: 11px;
