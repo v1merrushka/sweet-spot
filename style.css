@@ -225,7 +225,7 @@ button:hover {
 .hero__badge {
   position: absolute;
   left: 97px;
-  top: 56px;
+  top: 33px;
   width: 270px;
   height: 38px;
   background: var(--pink);
