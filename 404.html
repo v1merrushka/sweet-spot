@@ -6,11 +6,8 @@
   <meta name="robots" content="noindex">
   <title>Sweet Spot — 404, страница не найдена</title>
   <script>
-    /* 404 открывается по ЛЮБОМУ несуществующему адресу (например /a/b/c), поэтому пути к файлам считаем от корня сайта.
-       SITE_ROOT: '/' (свой домен, Netlify, Vercel, GitHub Pages user-сайт)
-       или '/имя-репозитория/' (GitHub Pages проекта). При открытии файла с диска (file://) ничего не меняется. */
     (function () {
-      var SITE_ROOT = '/';
+      var SITE_ROOT = '/sweet-spot/';
       if (location.protocol !== 'file:') document.write('<base href="' + SITE_ROOT + '">');
     })();
   </script>
