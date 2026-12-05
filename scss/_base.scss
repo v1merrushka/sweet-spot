@@ -1,0 +1,115 @@
+// ========== BASE: шрифты, переменные, сброс, общие компоненты (.btn, .round, .hand) ==========
+@use "variables" as *;
+@use "mixins" as *;
+
+@font-face {
+  font-family: "Soyuz Grotesk";
+  src: url("fonts/SoyuzGroteskBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pacifico";
+  src: url("fonts/Pacifico-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  --blue: #2299D3;
+  --yellow: #FDDE36;
+  --pink: #F24584;
+  --gray: #929292;
+  --brown: #713415;
+  --green: #45CC33;
+  --beige-dots: #FDF6D2;
+  --bg: #FDF6D2;
+  --white: #FFFEF5;
+  --yellow-soft: rgba(253, 222, 54, 0.15);
+  --black: #000000;
+  --fs-nav: 15px;
+  --fs-btn: 53px;
+  --fs-h2: 66px;
+  --fs-h3: 36px;
+  --fs-desc: 17px;
+  --fs-benefit: 25px;
+  --fs-hand: 46px;
+  --fs-small: 16px;
+  --fs-h1-m: 35px;
+  --radius: 40px;
+  --border: 4px solid var(--brown);
+  --content: 1154px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Soyuz Grotesk", sans-serif;
+  font-weight: 700;
+  color: var(--brown);
+  text-transform: lowercase;
+  background-color: #FDF6D2;
+  background-image: radial-gradient(circle, rgba(253, 222, 54, 0.15) 0 47.6px, transparent 48.2px);
+  background-size: 148.6px 173px;
+  background-position: 44px -33px;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.btn {
+  background: var(--blue);
+  color: var(--white);
+  border-radius: 39.5px;
+  width: 374px;
+  height: 79px;
+  font-size: 39px;
+  display: block;
+  text-align: center;
+  line-height: 79px;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover,
+.round:hover,
+button:hover {
+  background: #F24584;
+}
+
+.round {
+  border-radius: 50%;
+  background: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.hand {
+  font-family: $font-script;
+  font-size: var(--fs-hand);
+  color: var(--pink);
+  text-transform: none;
+}

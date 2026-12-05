@@ -1,0 +1,13 @@
+// Точка входа. Порядок @use = порядок каскада в итоговом style.css (не менять).
+@use "base";
+@use "header";
+@use "hero";
+@use "cats";
+@use "products";
+@use "location";
+@use "footer";
+@use "cart";
+@use "about";
+@use "mobile";
+@use "desserts";
+@use "animations";

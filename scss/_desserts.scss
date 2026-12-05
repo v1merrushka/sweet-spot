@@ -1,0 +1,261 @@
+// Страница «Десерты». Все селекторы под .page-desserts — десктоп остальных страниц не затрагивается.
+@use "variables" as *;
+
+.page-desserts {
+  background: #FDF6D2;
+  background-image: radial-gradient(circle, rgba(253, 222, 54, 0.18) 0 28px, transparent 29px);
+  background-size: 92px 104px;
+
+  .header { display: none; }
+
+  .dhead {
+    position: relative;
+    width: 440px;
+    max-width: 100%;
+    height: 118px;
+    margin: 0 auto;
+  }
+
+  .dhead__logo {
+    position: absolute;
+    left: 13px;
+    top: 28px;
+    width: 97px;
+    height: auto;
+  }
+
+  .dhead__bell {
+    position: absolute;
+    right: 16px;
+    top: 34px;
+    width: 66px;
+    height: 65px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  .dhead__bell img {
+    width: 66px;
+    height: 65px;
+    object-fit: contain;
+  }
+
+  .dfilters {
+    position: relative;
+    z-index: 2;
+    width: 408px;
+    max-width: calc(100% - 32px);
+    height: 78px;
+    margin: -8px auto 0;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FFFEF5;
+    border-radius: 39px;
+    box-shadow: 0 4px 5.6px #CFC48E;
+  }
+
+  .dfilters__item {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFFEF5;
+  }
+
+  .dfilters__item img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+  }
+
+  .dfilters__item--on {
+    background: #F24584;
+  }
+
+  .dfilters__item--on svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .dfilters__item:nth-child(2) { background: #F24584; }
+  .dfilters__item:nth-child(3) { background: #2299D3; }
+  .dfilters__item:nth-child(4) { background: #45CC33; }
+  .dfilters__item:nth-child(5) { background: #2299D3; }
+  .dfilters__item:nth-child(6) { background: #FDDE36; }
+
+  .dpage {
+    width: 440px;
+    max-width: 100%;
+    margin: 18px auto 0;
+    background: #FFFEF5;
+    border-radius: 28px 28px 0 0;
+    padding: 0 0 28px;
+    overflow: hidden;
+  }
+
+  .dbanner {
+    margin: 0;
+    height: 48px;
+    line-height: 48px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #FFFEF5;
+  }
+
+  .dbanner--pink { background: #F24584; }
+  .dbanner--yellow {
+    background: #FDDE36;
+    color: #713415;
+    margin-top: 8px;
+  }
+
+  .dlist {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    padding: 22px 16px 8px;
+  }
+
+  .dcard {
+    position: relative;
+    width: 392px;
+    max-width: 100%;
+    background: #FFFEF5;
+    border: 7px solid #F24584;
+    border-radius: 28px;
+    overflow: visible;
+  }
+
+  .dcard__fav {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 36px;
+    height: 36px;
+    border: 0;
+    background: transparent;
+    z-index: 2;
+  }
+
+  .dcard__fav::before {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 26px;
+    margin: 4px auto 0;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 20s-7-4.4-7-9a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 4.6-7 9-7 9z' fill='none' stroke='%23F24584' stroke-width='2'/></svg>") center / contain no-repeat;
+  }
+
+  .dcard__fav--on::before {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 20s-7-4.4-7-9a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 4.6-7 9-7 9z' fill='%23F24584'/></svg>");
+  }
+
+  .dcard__pic {
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 16px 0;
+  }
+
+  .dcard__pic img {
+    max-width: 100%;
+    max-height: 190px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .dcard__name {
+    margin: 0;
+    height: 64px;
+    line-height: 64px;
+    background: #F24584;
+    color: #FFFEF5;
+    text-align: center;
+    font-size: 32px;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .dcard__price {
+    position: absolute;
+    left: 50%;
+    bottom: -16px;
+    transform: translateX(-50%);
+    min-width: 92px;
+    height: 32px;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    background: #FFFEF5;
+    border: 3px solid #F24584;
+    border-radius: 16px;
+    color: #F24584;
+    font-size: 18px;
+    line-height: 1;
+  }
+
+  .dcard__price img {
+    width: 14px;
+    height: auto;
+  }
+
+  .dpager {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 28px 0 8px;
+  }
+
+  .dpager__btn {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: #F24584;
+    color: #FFFEF5;
+    font-size: 28px;
+    line-height: 44px;
+  }
+
+  .dpager__n {
+    font-size: 28px;
+    color: #F24584;
+  }
+
+  .footer {
+    margin-top: 0;
+  }
+
+  .menu {
+    display: block;
+  }
+}
+
+@media (min-width: 768px) {
+  .page-desserts {
+    .dhead,
+    .dfilters,
+    .dpage {
+      width: 440px;
+    }
+
+    .menu {
+      position: fixed;
+      left: 50%;
+      bottom: 12px;
+      transform: translateX(-50%);
+      width: 408px;
+    }
+  }
+}

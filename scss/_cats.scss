@@ -1,0 +1,104 @@
+// ========== CATEGORIES ==========
+@use "variables" as *;
+@use "mixins" as *;
+
+.cats {
+  width: 1154px;
+  height: 134px;
+  margin: 112px auto 30px;
+  background: var(--white);
+  border-radius: 97px;
+  @include card-shadow;
+  display: block;
+  padding: 28px 94px 19px;
+  box-sizing: border-box;
+  // .cats теперь контейнер Swiper: сбрасываем его стили, чтобы вид не изменился
+  position: static;
+  z-index: auto;
+  overflow: visible; // иконки категорий выступают за плашку
+
+  // flex-раскладка рядка перенесена сюда (внутри .swiper-wrapper)
+  &__wrapper {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 14px;
+    width: 100%;
+    height: 100%;
+    z-index: auto;
+  }
+
+  // Пока все категории помещаются в плашку, ряд сдвигать не нужно: убираем transform
+  // у .swiper-wrapper, чтобы браузер не выносил его в отдельный слой (вид остаётся пиксель-в-пиксель).
+  // Класс ставит script.js по состоянию Swiper (isLocked); при необходимости прокрутки он снимается.
+  &--static &__wrapper {
+    transform: none !important;
+  }
+}
+
+// сброс transform / backface-visibility у слайдов Swiper; должен идти ДО .cat:hover
+.cats .cat {
+  transform: none;
+  -webkit-backface-visibility: visible;
+  backface-visibility: visible;
+}
+
+.cat {
+  position: static; // сброс position: relative от .swiper-slide
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  width: 178px;
+  height: 143px;
+  font-size: 25px;
+  line-height: 24px;
+  transition: transform 0.2s;
+  flex-shrink: 0;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  &__ic {
+    position: relative;
+    width: 95px;
+    height: 95px;
+    margin-top: -40px;
+    // stick out above the pill
+  }
+
+  &__ic img {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+  }
+
+  &__ic img:first-child {
+    width: 100%;
+    height: 100%;
+  }
+
+  &__ic img:last-child {
+    width: 55%;
+    top: 0;
+    bottom: 0;
+  }
+
+  &:nth-child(1) {
+    color: var(--pink);
+  }
+
+  &:nth-child(2), &:nth-child(4) {
+    color: var(--blue);
+  }
+
+  &:nth-child(3) {
+    color: var(--green);
+  }
+
+  &:nth-child(5) {
+    color: var(--yellow);
+  }
+}

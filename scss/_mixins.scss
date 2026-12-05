@@ -1,0 +1,6 @@
+@use "variables" as *;
+
+// Тень карточек (повторяется в .cats, .loc__map, .cart, .about__card)
+@mixin card-shadow {
+  box-shadow: 0 4px 5.6px $shadow-warm;
+}

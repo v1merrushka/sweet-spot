@@ -1,0 +1,12 @@
+// ========== ANIMATIONS (animate.css) ==========
+// Исходное состояние блоков с data-animate (его добавляет script.js только если анимации включены).
+.reveal-hidden {
+  opacity: 0;
+}
+
+// Если в системе включено «уменьшить движение» — анимации отключены.
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated {
+    animation: none !important;
+  }
+}
