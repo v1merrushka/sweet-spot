@@ -553,13 +553,13 @@
       height: auto;
     }
 
-    h4, p, &__socials {
+    h3, p, &__socials {
       position: absolute;
       margin: 0;
       white-space: nowrap;
     }
 
-    h4 {
+    h3 {
       font-size: 25px;
       line-height: 24px;
     }
@@ -570,12 +570,12 @@
       gap: 9px;
     }
 
-    &__col:nth-of-type(1) > h4:nth-of-type(1) {
+    &__col:nth-of-type(1) > h3:nth-of-type(1) {
       left: 125px;
       top: 247.21px;
     }
 
-    &__col:nth-of-type(1) > h4:nth-of-type(2) {
+    &__col:nth-of-type(1) > h3:nth-of-type(2) {
       left: 125px;
       top: 319.21px;
     }
@@ -605,7 +605,7 @@
       height: 30.61px;
     }
 
-    &__col:nth-of-type(2) > h4 {
+    &__col:nth-of-type(2) > h3 {
       left: 123px;
       top: 399.31px;
     }
