@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sweet Spot — десерты</title>
+  <link rel="preload" href="fonts/SoyuzGroteskBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-desserts">
+  <header class="dhead">
+    <a href="index.html"><img class="dhead__logo" src="images/logo-mobile.png" alt="sweet spot"></a>
+    <button class="dhead__bell" aria-label="уведомления">
+      <img src="images/icon-bell.png" alt="">
+    </button>
+  </header>
+
+  <nav class="dfilters" aria-label="категории">
+    <a class="dfilters__item dfilters__item--on" href="desserts.html" aria-label="избранное">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 4.6-7 9-7 9z" fill="#FFFEF5"/></svg>
+    </a>
+    <a class="dfilters__item" href="#list" aria-label="хлеб"><img src="images/cat1-icon.svg" alt=""></a>
+    <a class="dfilters__item" href="#list" aria-label="выпечка"><img src="images/cat2-icon.svg" alt=""></a>
+    <a class="dfilters__item" href="#list" aria-label="торты"><img src="images/cat3-icon.svg" alt=""></a>
+    <a class="dfilters__item" href="#list" aria-label="напитки"><img src="images/cat4-icon.svg" alt=""></a>
+    <a class="dfilters__item" href="#list" aria-label="завтраки"><img src="images/icon-breakfast-new.png" alt=""></a>
+  </nav>
+
+  <main class="dpage">
+    <h1 class="dbanner dbanner--pink">✦ выпечка ✦</h1>
+
+    <div class="dlist" id="list">
+      <article class="dcard">
+        <button class="dcard__fav" aria-label="в избранное"></button>
+        <div class="dcard__pic"><img src="images/p-matcha.png" alt="матчасан"></div>
+        <h2 class="dcard__name">матчасан</h2>
+        <div class="dcard__price">7.99<img src="images/icon-byn.png" alt="Б"></div>
+      </article>
+      <article class="dcard">
+        <button class="dcard__fav" aria-label="в избранное"></button>
+        <div class="dcard__pic"><img src="images/p-choco.png" alt="шокосан"></div>
+        <h2 class="dcard__name">шокосан</h2>
+        <div class="dcard__price">9.99<img src="images/icon-byn.png" alt="Б"></div>
+      </article>
+      <article class="dcard">
+        <button class="dcard__fav" aria-label="в избранное"></button>
+        <div class="dcard__pic"><img src="images/hero-croissant.png" alt="круассан"></div>
+        <h2 class="dcard__name">круассан</h2>
+        <div class="dcard__price">8.99<img src="images/icon-byn.png" alt="Б"></div>
+      </article>
+      <article class="dcard">
+        <button class="dcard__fav" aria-label="в избранное"></button>
+        <div class="dcard__pic"><img src="images/p-macaron.png" alt="пирог cherry"></div>
+        <h2 class="dcard__name">пирог cherry</h2>
+        <div class="dcard__price">7.99<img src="images/icon-byn.png" alt="Б"></div>
+      </article>
+      <article class="dcard">
+        <button class="dcard__fav" aria-label="в избранное"></button>
+        <div class="dcard__pic"><img src="images/p-macaron.png" alt="даниш вишня"></div>
+        <h2 class="dcard__name">даниш вишня</h2>
+        <div class="dcard__price">7.99<img src="images/icon-byn.png" alt="Б"></div>
+      </article>
+      <article class="dcard">
+        <button class="dcard__fav" aria-label="в избранное"></button>
+        <div class="dcard__pic"><img src="images/hero-croissant.png" alt="круассан"></div>
+        <h2 class="dcard__name">круассан</h2>
+        <div class="dcard__price">7.99<img src="images/icon-byn.png" alt="Б"></div>
+      </article>
+    </div>
+
+    <h2 class="dbanner dbanner--yellow">✦ ваши избранные ✦</h2>
+
+    <div class="dlist">
+      <article class="dcard">
+        <button class="dcard__fav dcard__fav--on" aria-label="в избранном"></button>
+        <div class="dcard__pic"><img src="images/p-matcha.png" alt="матчасан"></div>
+        <h2 class="dcard__name">матчасан</h2>
+        <div class="dcard__price">7.99<img src="images/icon-byn.png" alt="Б"></div>
+      </article>
+      <article class="dcard">
+        <button class="dcard__fav dcard__fav--on" aria-label="в избранном"></button>
+        <div class="dcard__pic"><img src="images/p-choco.png" alt="шокосан"></div>
+        <h2 class="dcard__name">шокосан</h2>
+        <div class="dcard__price">7.99<img src="images/icon-byn.png" alt="Б"></div>
+      </article>
+    </div>
+
+    <nav class="dpager" aria-label="страницы">
+      <button class="dpager__btn" aria-label="назад">‹</button>
+      <span class="dpager__n">1</span>
+      <button class="dpager__btn" aria-label="вперёд">›</button>
+    </nav>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="footer__in">
+      <img class="footer__logo" src="images/logo-new.png" alt="sweet spot">
+      <div class="footer__col">
+        <h4>для заказа:</h4>
+        <p><img src="images/icon-phone-new.png" alt="" width="22">+375 (29) 385-51-32</p>
+        <h4>следите за нами:</h4>
+        <div class="footer__socials">
+          <a href="#"><img src="images/icon-tiktok.png" alt="tiktok" width="28"></a>
+          <a href="#"><img src="images/icon-instagram.png" alt="instagram" width="28"></a>
+          <a href="#"><img src="images/icon-telegram.png" alt="telegram" width="28"></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>время работы</h4>
+        <p><img src="images/icon-clock-new.png" alt="" width="24">пн-пт: 09:00-21:00</p>
+        <p>сб: 10:00-17:00</p>
+        <p>вс: выходной</p>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="menu">
+    <a class="round" href="#"><img src="images/icon-search-new.png" alt="поиск" class="icon-search" width="30"></a>
+    <a class="round" href="desserts.html"><img src="images/icon-fav.png" alt="избранное" width="28"></a>
+    <a class="round" href="cart.html"><img src="images/icon-bag-new.png" alt="корзина" class="icon-bag" width="30"></a>
+    <button class="round menu__burger" aria-label="меню">
+      <img src="images/icon-burger.png" alt="меню" width="28">
+    </button>
+    <div class="menu__list">
+      <a href="index.html">главная</a>
+      <a href="about.html">о нас</a>
+      <a href="desserts.html">десерты</a>
+      <a href="cart.html">корзина</a>
+      <a href="404.html">контакты</a>
+    </div>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "sweet-spot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sweet Spot — учебный проект (HTML + SCSS + Flexbox + animate.css + Swiper)",
+  "scripts": {
+    "sass": "sass scss/style.scss:style.css scss/404.scss:404.css --no-source-map",
+    "sass:watch": "sass scss/style.scss:style.css scss/404.scss:404.css --no-source-map --watch",
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  }
+}

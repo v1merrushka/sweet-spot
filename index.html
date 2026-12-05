@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sweet Spot</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+  <link rel="preload" href="fonts/SoyuzGroteskBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="header__side">
+      <a class="round" href="#"><img src="images/icon-search-new.png" alt="поиск" class="icon-search"></a>
+      <a href="index.html">главная</a>
+      <a href="about.html">о нас</a>
+      <a href="404.html">контакты</a>
+    </nav>
+    <img class="header__logo" src="images/logo.png" alt="sweet spot">
+    <nav class="header__side header__side--right">
+      <a class="round" href="cart.html"><img src="images/icon-bag-new.png" alt="корзина" class="icon-bag"></a>
+      <a href="#footer">доставка</a>
+      <a href="#location">адреса</a>
+      <a href="#desserts">десерты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="hero__t hero__t--1">свежие</span>
+      <span class="hero__t hero__t--2">десерты!</span>
+      <div class="hero__ribbon"><span>новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦ новинка ✦</span></div>
+      <div class="hero__badge">новые вкусы!</div>
+      <img class="hero__swish--b" src="images/swish-brown.svg" alt="">
+      <img class="hero__img" src="images/hero-croissant.png" alt="круассан">
+      <img class="hero__swish--c" src="images/swish-blue.svg" alt="">
+      <a class="btn" href="cart.html">заказать</a>
+    </section>
+
+    <section class="cats swiper" data-animate="fadeIn">
+      <div class="swiper-wrapper cats__wrapper">
+        <a class="cat swiper-slide" href="#desserts">
+          <span class="cat__ic">
+            <img src="images/cat1-halo.svg" alt="">
+            <img src="images/cat1-icon.svg" alt="">
+          </span>
+          хлеб
+        </a>
+        <a class="cat swiper-slide" href="#desserts">
+          <span class="cat__ic">
+            <img src="images/cat2-halo.svg" alt="">
+            <img src="images/cat2-icon.svg" alt="">
+          </span>
+          выпечка
+        </a>
+        <a class="cat swiper-slide" href="#desserts">
+          <span class="cat__ic">
+            <img src="images/cat3-halo.svg" alt="">
+            <img src="images/cat3-icon.svg" alt="">
+          </span>
+          торты
+        </a>
+        <a class="cat swiper-slide" href="#desserts">
+          <span class="cat__ic">
+            <img src="images/cat4-halo.svg" alt="">
+            <img src="images/cat4-icon.svg" alt="">
+          </span>
+          напитки
+        </a>
+        <a class="cat swiper-slide" href="#desserts">
+          <span class="cat__ic">
+            <img src="images/cat5-halo.svg" alt="">
+            <img src="images/icon-breakfast-new.png" alt="">
+          </span>
+          завтраки
+        </a>
+      </div>
+    </section>
+
+    <section class="products" id="desserts">
+      <div class="products__stripes products__stripes--top" aria-hidden="true">
+        <div class="products__stripe products__stripe--pink"></div>
+        <div class="products__stripe products__stripe--blue"></div>
+        <div class="products__stripe products__stripe--yellow"></div>
+      </div>
+      <div class="products__stripes products__stripes--bottom" aria-hidden="true">
+        <div class="products__stripe products__stripe--yellow"></div>
+        <div class="products__stripe products__stripe--blue"></div>
+        <div class="products__stripe products__stripe--pink"></div>
+      </div>
+      <div class="products__grid">
+        <article class="card" data-animate="fadeInUp">
+          <div class="card__circle">
+            <img src="images/ph1.svg" alt="">
+            <img class="card__photo" src="images/p-choco.png" alt="шокосан">
+          </div>
+          <h3 class="card__t">шокосан</h3>
+          <p class="card__d">слоёный круассан из сливочного теста с начинкой из тягучего тёмного шоколада. сверху покрыт блестящей шоколадной глазурью и хрустящей кондитерской посыпкой. идеальный десерт к чашке кофе или чая.</p>
+        </article>
+        <article class="card" data-animate="fadeInUp">
+          <div class="card__circle">
+            <img src="images/ph2.svg" alt="">
+            <img class="card__photo" src="images/p-matcha.png" alt="матчасан">
+          </div>
+          <h3 class="card__t">матчасан</h3>
+          <p class="card__d">слоёный круассан из масляного теста с начинкой из нежного матча-крема. сверху покрыт белой шоколадной глазурью и щедро посыпан молотым матча. изысканный японский акцент в классической французской выпечке.</p>
+        </article>
+        <article class="card" data-animate="fadeInUp">
+          <div class="card__circle">
+            <img src="images/ph3.svg" alt="">
+            <img class="card__photo" src="images/p-macaron.png" alt="макарон">
+          </div>
+          <h3 class="card__t">макарон</h3>
+          <p class="card__d">макарон с черничной начинкой нежный французский макарун из миндальной муки с хрустящей корочкой и мягкой серединой. внутри — густой черничный крем из натуральных ягод с лёгкой кислинкой.</p>
+        </article>
+        <article class="card" data-animate="fadeInUp">
+          <div class="card__circle">
+            <img src="images/ph4.svg" alt="">
+            <img class="card__photo card__photo--combo" src="images/p-combo.png" alt="свит комбо">
+          </div>
+          <h3 class="card__t">свит комбо</h3>
+          <p class="card__d">освежающий айслатте на основе эспрессо с нежным молоком и льдом, в паре с ним — нежный макарун с щедрой начинкой из голубики. идеальное сочетание для сладкого перерыва.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="loc" id="location">
+      <h2>✦ где нас найти? ✦</h2>
+      <span class="loc__tag">ул. свердлова 19</span>
+      <div class="loc__map-wrap" data-animate="fadeIn">
+        <img class="loc__paperclip" src="images/paperclip.png" alt="">
+        <div class="loc__map">
+          <iframe class="loc__frame" title="ул. Свердлова 19, Минск" src="https://www.openstreetmap.org/export/embed.html?bbox=27.5485%2C53.8844%2C27.5725%2C53.8964&layer=mapnik&marker=53.8904111%2C27.5604915"></iframe>
+        </div>
+        <span class="hand hand--mmm">м-м-м!</span>
+        <span class="hand hand--tasty">вкусно и сладко!</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="footer__in">
+      <img class="footer__logo" src="images/logo-new.png" alt="sweet spot">
+      <div class="footer__col">
+        <h4>для заказа:</h4>
+        <p><img src="images/icon-phone-new.png" alt="" width="22">+375 (29) 385-51-32</p>
+        <h4>следите за нами:</h4>
+        <div class="footer__socials">
+          <a href="#"><img src="images/icon-tiktok.png" alt="tiktok" width="28"></a>
+          <a href="#"><img src="images/icon-instagram.png" alt="instagram" width="28"></a>
+          <a href="#"><img src="images/icon-telegram.png" alt="telegram" width="28"></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>время работы</h4>
+        <p><img src="images/icon-clock-new.png" alt="" width="24">пн-пт: 09:00-21:00</p>
+        <p>сб: 10:00-17:00</p>
+        <p>вс: выходной</p>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="menu">
+    <a class="round" href="#"><img src="images/icon-search-new.png" alt="поиск" class="icon-search" width="30"></a>
+    <a class="round" href="#"></a>
+    <a class="round" href="cart.html"><img src="images/icon-bag-new.png" alt="корзина" class="icon-bag" width="30"></a>
+    <button class="round menu__burger" aria-label="меню">
+      <img src="images/icon-burger.png" alt="меню" width="28">
+    </button>
+    <div class="menu__list">
+      <a href="index.html">главная</a>
+      <a href="about.html">о нас</a>
+      <a href="cart.html">корзина</a>
+      <a href="404.html">контакты</a>
+    </div>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
