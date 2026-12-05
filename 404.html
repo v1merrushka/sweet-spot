@@ -85,7 +85,7 @@
 
   <script src="script.js"></script>
   <script>
-    /* из-за <base> ссылки «#» и «#footer» вели бы на главную; на этой странице оставляем их на месте */
+
     document.addEventListener('click', function (e) {
       var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
       if (!a) return;
