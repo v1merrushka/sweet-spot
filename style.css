@@ -253,7 +253,7 @@ button:hover {
   width: 426px;
   height: 117px;
   object-fit: contain;
-  z-index: 4;
+  z-index: 3;
 }
 .hero__swish--c {
   position: absolute;
